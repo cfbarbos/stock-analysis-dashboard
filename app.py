@@ -27,7 +27,8 @@ from services.visualization import ChartGenerator
 STOCKS = {
     'PETR4': {'ticker': 'PETR4.SA', 'name': 'Petrobras', 'color': '#00A859'},
     'ITUB4': {'ticker': 'ITUB4.SA', 'name': 'Itaú', 'color': '#FF6600'},
-    'VALE3': {'ticker': 'VALE3.SA', 'name': 'Vale', 'color': '#0066CC'}
+    'VALE3': {'ticker': 'VALE3.SA', 'name': 'Vale', 'color': '#0066CC'},
+    'BBAS3': {'ticker': 'BBAS3.SA', 'name': 'Banco do Brasil', 'color': '#FFDD00'}
 }
 
 # Usar dados do último ano (dados reais disponíveis)
@@ -126,7 +127,7 @@ def about():
         <div class="container mt-5">
             <h1>Sobre o Projeto</h1>
             <p>Sistema de análise de ações brasileiras desenvolvido em Python/Flask.</p>
-            <p><strong>Ações analisadas:</strong> Petrobras (PETR4), Itaú (ITUB4), Vale (VALE3)</p>
+            <p><strong>Ações analisadas:</strong> Petrobras (PETR4), Itaú (ITUB4), Vale (VALE3), Banco do Brasil (BBAS3)</p>
             <p><strong>Período:</strong> 2025</p>
             <a href="/" class="btn btn-primary">Voltar ao Dashboard</a>
         </div>

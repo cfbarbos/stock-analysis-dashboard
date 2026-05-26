@@ -21,7 +21,7 @@
         <div class="row mb-4">
             {% for ticker, data in summary.items() %}
             {% if ticker not in ['best_performer', 'worst_performer'] %}
-            <div class="col-md-4">
+            <div class="col-md-3">
                 <div class="card shadow-sm">
                     <div class="card-body">
                         <h5 class="card-title">{{ stocks[ticker].name }}</h5>
