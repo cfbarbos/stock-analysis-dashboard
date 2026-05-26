@@ -1,0 +1,15 @@
+# Arquivos temporários do Bob
+*.tmp
+*.log
+
+# Cache local
+cache/
+
+# Configurações pessoais (não compartilhar)
+personal_preferences.json
+
+# Backups
+*.backup
+*.bak
+
+# Made with Bob

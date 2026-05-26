@@ -1,0 +1,83 @@
+{
+  "project": {
+    "name": "Stock Analysis System",
+    "type": "python-flask",
+    "description": "Sistema de análise de ações brasileiras com dados reais da B3",
+    "version": "1.0.0"
+  },
+  "language": {
+    "primary": "pt-BR",
+    "code_comments": "pt-BR",
+    "documentation": "pt-BR"
+  },
+  "coding_standards": {
+    "python": {
+      "style_guide": "PEP 8",
+      "max_line_length": 100,
+      "docstring_style": "Google",
+      "type_hints": true,
+      "async_preferred": false
+    },
+    "naming_conventions": {
+      "classes": "PascalCase",
+      "functions": "snake_case",
+      "variables": "snake_case",
+      "constants": "UPPER_SNAKE_CASE"
+    }
+  },
+  "project_structure": {
+    "backend": "Flask",
+    "data_sources": ["yfinance", "Brapi", "Alpha Vantage", "Twelve Data"],
+    "visualization": "Plotly",
+    "frontend": "Bootstrap 5",
+    "caching": "Flask-Caching"
+  },
+  "domain_knowledge": {
+    "industry": "financial_markets",
+    "focus": "brazilian_stocks",
+    "key_metrics": [
+      "performance",
+      "volatility",
+      "returns",
+      "correlation",
+      "volume",
+      "sharpe_ratio",
+      "max_drawdown"
+    ],
+    "stocks_tracked": ["PETR4", "ITUB4", "VALE3", "BBAS3"]
+  },
+  "development_preferences": {
+    "error_handling": "comprehensive",
+    "logging": "detailed",
+    "validation": "strict",
+    "caching_strategy": "aggressive",
+    "fallback_sources": true
+  },
+  "code_generation": {
+    "include_docstrings": true,
+    "include_type_hints": true,
+    "include_error_handling": true,
+    "include_logging": true,
+    "add_comments": "when_complex"
+  },
+  "testing": {
+    "framework": "pytest",
+    "coverage_target": 80,
+    "test_data_sources": true
+  },
+  "documentation": {
+    "format": "markdown",
+    "include_examples": true,
+    "include_api_docs": true,
+    "language": "pt-BR"
+  },
+  "custom_instructions": [
+    "Sempre validar dados financeiros antes de processar",
+    "Implementar fallback entre múltiplas fontes de dados",
+    "Usar cache agressivo para reduzir chamadas de API",
+    "Incluir tratamento de erros detalhado para APIs externas",
+    "Manter compatibilidade com dados da B3 (Bolsa brasileira)",
+    "Priorizar performance e confiabilidade dos dados",
+    "Documentar fórmulas financeiras usadas nos cálculos"
+  ]
+}
